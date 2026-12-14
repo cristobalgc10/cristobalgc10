@@ -42,6 +42,12 @@
   <img src="https://img.shields.io/github/license/cristobalgc10/destiny-manifest-manager?style=flat-square" alt="MIT">
 </p>
 
+### 🛍️ Also building: Glimio
+
+<a href="https://glimioapp.com/"><img src="https://glimioapp.com/share.jpg" alt="Glimio" width="420"></a>
+
+**[Glimio](https://glimioapp.com/)** lets you search and compare Mercari Japan listings from the web, in yen and euros, and save your searches. It sends you a Telegram alert when a new listing appears or a price changes. It is in invite-only early access, and the source code is private.
+
 ### 🧰 Toolbox
 
 **Data and BI**
